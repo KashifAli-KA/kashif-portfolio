@@ -61,13 +61,13 @@ export default function CaseStudy() {
         <div className="mt-7 flex flex-wrap gap-3 font-display font-bold">
           <a
             href={LIVE_URL}
-            className="rounded-xl bg-accent px-5 py-3 text-on-accent transition-transform hover:-translate-y-0.5"
+            className="rounded-xl bg-accent px-5 py-3 text-on-accent transition-transform motion-reduce:transition-none hover:-translate-y-0.5"
           >
             Open live site
           </a>
           <a
             href={REPO_URL}
-            className="rounded-xl border-2 border-ink px-5 py-3 transition-transform hover:-translate-y-0.5"
+            className="rounded-xl border-2 border-ink px-5 py-3 transition-transform motion-reduce:transition-none hover:-translate-y-0.5"
           >
             View source code
           </a>
@@ -188,19 +188,19 @@ export default function CaseStudy() {
       <div className="mt-16 flex flex-wrap gap-3 border-t border-line pt-8 font-display font-bold">
         <Link
           href="/"
-          className="rounded-xl bg-accent px-5 py-3 text-on-accent transition-transform hover:-translate-y-0.5"
+          className="rounded-xl bg-accent px-5 py-3 text-on-accent transition-transform motion-reduce:transition-none hover:-translate-y-0.5"
         >
           Back to portfolio
         </Link>
         <a
           href={LIVE_URL}
-          className="rounded-xl border-2 border-ink px-5 py-3 transition-transform hover:-translate-y-0.5"
+          className="rounded-xl border-2 border-ink px-5 py-3 transition-transform motion-reduce:transition-none hover:-translate-y-0.5"
         >
           Open live site
         </a>
         <a
           href={REPO_URL}
-          className="rounded-xl border-2 border-ink px-5 py-3 transition-transform hover:-translate-y-0.5"
+          className="rounded-xl border-2 border-ink px-5 py-3 transition-transform motion-reduce:transition-none hover:-translate-y-0.5"
         >
           View source code
         </a>

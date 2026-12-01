@@ -1,13 +1,18 @@
 @import "tailwindcss";
 
 :root {
+  --panel: #0b0f24;
+  --panel-ink: #eef1f6;
+  --panel-text: #c9cfe6;
+  --panel-muted: #aeb5cf;
+  --panel-faint: #8d96b3;
+  --panel-hover: #aeb5ff;
+  --panel-block: #3340ff;
+  --live: #3ddc84;
+  --glow: rgba(80, 96, 255, 0.55);
+  --glow-soft: rgba(80, 96, 255, 0.45);
+  --grid-line: rgba(255, 255, 255, 0.05);
   --bg: #f5f7fa;
-  --surface: #ffffff;
-  --ink: #14171f;
-  --muted: #5a6272;
-  --line: #dde2ea;
-  --accent: #3340ff;
-  --on-accent: #ffffff;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -32,6 +37,14 @@
   --color-on-accent: var(--on-accent);
   --font-display: var(--font-heading);
   --font-body: var(--font-newsreader);
+  --color-panel: var(--panel);
+  --color-panel-ink: var(--panel-ink);
+  --color-panel-text: var(--panel-text);
+  --color-panel-muted: var(--panel-muted);
+  --color-panel-faint: var(--panel-faint);
+  --color-panel-hover: var(--panel-hover);
+  --color-panel-block: var(--panel-block);
+  --color-live: var(--live);
 }
 
 body {
@@ -105,10 +118,10 @@ html {
 /* Faint grid behind the hero */
 .hero-grid {
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+   linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
   background-size: 44px 44px;
-  mask-image: linear-gradient(#000, transparent 85%);
+    mask-image: linear-gradient(black, transparent 85%);
 }
 
 /* Link underline that slides in on hover */
@@ -158,4 +171,32 @@ html {
   .sticky-nav {
     animation: none;
   }
+}
+/* ---------- Finish: glows, focus, selection ---------- */
+.hero-glow {
+  background: radial-gradient(900px 500px at 85% 10%, var(--glow), transparent 60%);
+}
+.contact-glow {
+  background: radial-gradient(800px 400px at 15% 0%, var(--glow-soft), transparent 60%);
+}
+
+html,
+body {
+  overflow-x: clip;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus, var(--accent));
+  outline-offset: 3px;
+}
+.panel {
+  --focus: var(--panel-ink);
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+html {
+  scrollbar-color: var(--muted) var(--bg);
 }
