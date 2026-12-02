@@ -36,8 +36,8 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
-  return 
-       <html
+  return (
+      <html
       lang="en"
       data-scroll-behavior="smooth"
       suppressHydrationWarning
@@ -48,4 +48,5 @@ export default function RootLayout({
         {children}
       </body>
     </html>
+  );
 }
