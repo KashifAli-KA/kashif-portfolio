@@ -65,7 +65,6 @@ export default function Work() {
               className="h-auto w-full rounded-2xl border border-line shadow-lg"
             />
             <figcaption className="mt-2 font-display text-sm text-muted">
-              The same page on a phone
             </figcaption>
           </figure>
         </div>

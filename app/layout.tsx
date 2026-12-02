@@ -36,16 +36,16 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
-  return (
-    <html
+  return 
+       <html
       lang="en"
       data-scroll-behavior="smooth"
+      suppressHydrationWarning
       className={`${display.variable} ${body.variable}`}
     >
-      <body>
+      <body suppressHydrationWarning>
         <div className="progress" aria-hidden="true" />
         {children}
       </body>
     </html>
-  );
 }
