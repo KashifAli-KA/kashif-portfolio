@@ -58,7 +58,7 @@ export default function Work() {
           <figure className="mt-6 hidden max-w-[220px] md:block">
             <Image
               src="/images/garam-chai-mobile.webp"
-              alt="The same page on a phone"
+              alt=""
               width={716}
               height={1370}
               sizes="220px"
