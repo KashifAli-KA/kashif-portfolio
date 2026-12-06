@@ -38,13 +38,13 @@ export default function Hero() {
           <div className="rise d4 flex flex-wrap gap-3">
             <a
               href="#work"
-              className="rounded-xl border-2 border-white bg-white px-5 py-3.5 font-display font-bold text-panel transition-transform motion-reduce:transition-none hover:-translate-y-0.5"
+              className="btn rounded-xl px-5 py-3.5 font-display font-bold"
             >
               See my work
             </a>
             <a
               href="https://wa.me/923017536107"
-              className="rounded-xl border-2 border-white/35 px-5 py-3.5 font-display font-bold text-white transition-transform motion-reduce:transition-none hover:-translate-y-0.5"
+              className="btn rounded-xl px-5 py-3.5 font-display font-bold"
             >
               Message on WhatsApp
             </a>

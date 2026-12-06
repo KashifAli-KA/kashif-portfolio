@@ -112,29 +112,25 @@ export default function Work() {
           <div className="flex flex-wrap gap-3 font-display font-bold">
             <Link
               href="/work/garam-chai-house"
-              className="rounded-xl bg-accent px-5 py-3 text-on-accent transition-transform motion-reduce:transition-none hover:-translate-y-0.5"
+              className="btn btn-accent rounded-xl px-5 py-3"
             >
               Read the case study
             </Link>
             <a
               href={LIVE_URL}
-              className="rounded-xl border-2 border-ink px-5 py-3 transition-transform motion-reduce:transition-none hover:-translate-y-0.5"
+              className="btn rounded-xl px-5 py-3"
             >
               Open live site
             </a>
             <a
               href={REPO_URL}
-              className="rounded-xl border-2 border-ink px-5 py-3 transition-transform motion-reduce:transition-none hover:-translate-y-0.5"
+              className="btn rounded-xl px-5 py-3"
             >
               View source code
             </a>
           </div>
         </div>
       </article>
-
-      <div className="reveal mt-5 rounded-2xl border-2 border-dashed border-line px-6 py-5 text-muted">
-      
-      </div>
     </section>
   );
 }

@@ -15,7 +15,7 @@ const links = [
 ];
 
 const outline =
-  "rounded-xl border-2 border-white/35 px-5 py-3 font-display font-bold text-white transition-transform motion-reduce:transition-none hover:-translate-y-0.5";
+  "btn rounded-xl px-5 py-3 font-display font-bold";
 
 export default function Contact() {
   return (
@@ -37,7 +37,7 @@ export default function Contact() {
         <div className="flex flex-wrap gap-3">
           <a
             href={`mailto:${EMAIL}`}
-            className="rounded-xl border-2 border-white bg-white px-5 py-3 font-display font-bold text-panel transition-transform motion-reduce:transition-none hover:-translate-y-0.5"
+            className="btn rounded-xl px-5 py-3 font-display font-bold"
           >
             Email me
           </a>

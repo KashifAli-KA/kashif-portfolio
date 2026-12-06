@@ -13,6 +13,12 @@
   --glow-soft: rgba(80, 96, 255, 0.45);
   --grid-line: rgba(255, 255, 255, 0.05);
   --bg: #f5f7fa;
+  --surface: #ffffff;
+  --ink: #14171f;
+  --muted: #5a6272;
+  --line: #dde2ea;
+  --accent: #3340ff;
+  --on-accent: #ffffff;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -199,4 +205,63 @@ body {
 }
 html {
   scrollbar-color: var(--muted) var(--bg);
+}
+/* ---------- Buttons: outlined, with a fill that slides in on hover ---------- */
+.btn {
+  --btn-line: var(--ink);
+  --btn-text: var(--ink);
+  --btn-fill: var(--ink);
+  --btn-hover-text: var(--bg);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border: 2px solid var(--btn-line);
+  color: var(--btn-text);
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+.btn-accent {
+  --btn-line: var(--accent);
+  --btn-text: var(--accent);
+  --btn-fill: var(--accent);
+  --btn-hover-text: var(--on-accent);
+}
+.panel .btn {
+  --btn-line: var(--panel-muted);
+  --btn-text: var(--panel-ink);
+  --btn-fill: var(--panel-ink);
+  --btn-hover-text: var(--panel);
+}
+.btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--btn-fill);
+  transform: translateX(-101%);
+  transition: transform 0.4s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.btn:hover,
+.btn:focus-visible {
+  color: var(--btn-hover-text);
+}
+.btn:hover {
+  transform: translateY(-2px);
+}
+.btn:hover::before,
+.btn:focus-visible::before {
+  transform: none;
+}
+.btn:active {
+  transform: translateY(0) scale(0.98);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn,
+  .btn::before {
+    transition: none;
+  }
+  .btn:hover,
+  .btn:active {
+    transform: none;
+  }
 }
