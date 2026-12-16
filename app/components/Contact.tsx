@@ -54,7 +54,7 @@ export default function Contact() {
         </div>
 
         <p className="mt-14 font-display text-sm text-panel-faint">
-          © 2026 Kashif Ali. Built with Next.js, TypeScript and Tailwind CSS.
+          © 2026 Kashif Ali. All rights reserved.
         </p>
       </div>
     </footer>
