@@ -14,6 +14,9 @@ const body = Newsreader({
   variable: "--font-newsreader",
 });
 
+// Runs before the page is painted, so a saved theme never flashes the wrong colors.
+const themeScript = `try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark"){document.documentElement.setAttribute("data-theme",t)}}catch(e){}`;
+
 // Vercel fills this in with your live address, so it keeps working after a rename.
 const siteUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
   ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
@@ -43,6 +46,9 @@ export default function RootLayout({
       suppressHydrationWarning
       className={`${display.variable} ${body.variable}`}
     >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
       <body suppressHydrationWarning>
         <div className="progress" aria-hidden="true" />
         {children}

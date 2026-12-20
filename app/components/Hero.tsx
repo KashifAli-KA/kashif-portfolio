@@ -1,4 +1,5 @@
 import Image from "next/image";
+import ThemeToggle from "./ThemeToggle";
 
 const stack = ["React", "Next.js", "TypeScript", "Tailwind CSS", "Firebase"];
 
@@ -10,10 +11,11 @@ export default function Hero() {
 
       <nav className="relative flex items-center justify-between px-5 py-5 font-display text-base font-bold md:px-8">
         <span>Kashif Ali</span>
-        <div className="flex gap-5 font-medium">
+        <div className="flex items-center gap-4 font-medium sm:gap-5">
           <a href="#work" className="ulink hover:text-panel-hover">Work</a>
           <a href="#about" className="ulink hover:text-panel-hover">About</a>
           <a href="#contact" className="ulink hover:text-panel-hover">Contact</a>
+        <ThemeToggle />
         </div>
       </nav>
 

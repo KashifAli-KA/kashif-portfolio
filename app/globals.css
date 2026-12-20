@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 :root {
+  color-scheme: light dark;
   --panel: #0b0f24;
   --panel-ink: #eef1f6;
   --panel-text: #c9cfe6;
@@ -21,8 +22,11 @@
   --on-accent: #ffffff;
 }
 
+/* Dark colors apply when the device is in dark mode (and the visitor has not
+   picked Light), or when the visitor picks Dark with the theme button. */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
     --bg: #0f1218;
     --surface: #171b24;
     --ink: #eef1f6;
@@ -33,6 +37,20 @@
   }
 }
 
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0f1218;
+  --surface: #171b24;
+  --ink: #eef1f6;
+  --muted: #9aa3b5;
+  --line: #262c39;
+  --accent: #8a93ff;
+  --on-accent: #0f1218;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+}
 @theme inline {
   --color-bg: var(--bg);
   --color-surface: var(--surface);

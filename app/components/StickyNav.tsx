@@ -1,3 +1,5 @@
+import ThemeToggle from "./ThemeToggle";
+
 export default function StickyNav() {
   return (
     <nav
@@ -8,10 +10,11 @@ export default function StickyNav() {
         <a href="#top" className="hover:text-accent">
           Kashif Ali
         </a>
-        <div className="flex gap-5">
+        <div className="flex items-center gap-4 sm:gap-5">
           <a href="#work" className="ulink hover:text-accent">Work</a>
           <a href="#about" className="ulink hover:text-accent">About</a>
           <a href="#contact" className="ulink hover:text-accent">Contact</a>
+          <ThemeToggle />
         </div>
       </div>
     </nav>

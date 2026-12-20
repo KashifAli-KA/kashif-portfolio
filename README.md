@@ -2,7 +2,7 @@
 
 The personal portfolio website of Kashif Ali, a front-end developer from Rahim Yar Khan, Pakistan.
 
-Live site: Live site: https://kashifali-dev.vercel.app
+Live site: https://kashifali-dev.vercel.app
 
 ## What is on the site
 
