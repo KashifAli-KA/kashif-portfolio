@@ -68,7 +68,7 @@ export default function Hero() {
           </a>
         </div>
 
-        <div className="slide relative order-first w-full max-w-[170px] md:order-none md:ml-auto md:mr-4 md:max-w-[320px]">
+        <div className="slide relative order-first w-full max-w-[200px] justify-self-center md:justify-self-auto md:order-none md:ml-auto md:mr-4 md:max-w-[320px]">
           <div className="absolute inset-0 translate-x-4 translate-y-4 rounded-[20px] bg-panel-block" />
           <Image
             sizes="(min-width: 768px) 320px, 170px"

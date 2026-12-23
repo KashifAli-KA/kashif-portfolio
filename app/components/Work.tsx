@@ -43,7 +43,7 @@ export default function Work() {
               width={716}
               height={1370}
               sizes="100vw"
-              className="h-auto w-full md:hidden"
+              className="h-auto max-h-[420px] w-full object-cover object-top md:hidden"
             />
             <Image
               src="/images/garam-chai-desktop.webp"

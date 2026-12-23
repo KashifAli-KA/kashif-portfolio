@@ -283,3 +283,27 @@ html {
     transform: none;
   }
 }
+/* ---------- Phones ---------- */
+@media (max-width: 639px) {
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+  footer .btn {
+    width: calc(50% - 0.375rem);
+    padding-inline: 0.5rem;
+    white-space: nowrap;
+  }
+}
+
+/* Very narrow phones: one footer button per row */
+@media (max-width: 359px) {
+  footer .btn {
+    width: 100%;
+  }
+}
+
+/* The phone menu's focus ring uses the accent color */
+.menu-panel {
+  --focus: var(--accent);
+}
